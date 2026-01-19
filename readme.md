@@ -6,7 +6,7 @@
 
 在这里`vcpkg`​使用了`Visual Studio 2022 MSVC`编译器进行编译
 
-```cmake
+```bash
 vcpkg install qt5-base
 ```
 
@@ -28,7 +28,7 @@ vcpkg new --application
 
 声明项目用到的`qt5-base`依赖
 
-```cmake
+```bash
 vcpkg add port qt5-base
 ```
 
@@ -53,7 +53,7 @@ target_link_libraries(${PROJECT_NAME}
 
 创建源文件`main.cpp`
 
-```cmake
+```cpp
 #include <QApplication>
 #include <QWidget>
 
@@ -79,7 +79,7 @@ int main(int argc, char *argv[])
 
 ![image](assets/image-20260119232201-kyg1v25.png)
 
-```cmake
+```json
 {
   "version": 2,
   "configurePresets": [
@@ -115,7 +115,7 @@ int main(int argc, char *argv[])
 
 创建用户级预设配置`CMakeUserPresets.json`
 
-```cmake
+```json
 {
   "version": 2,
   "configurePresets": [
