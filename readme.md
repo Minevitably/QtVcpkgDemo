@@ -1,5 +1,7 @@
 # 在vscode中使用vcpkg+cmake配置qt5项目
 
+[源码](https://github.com/Minevitably/QtVcpkgDemo)
+
 # 1 使用vcpkg安装qt5
 
 安装`qt5-base`
@@ -150,3 +152,5 @@ int main(int argc, char *argv[])
 ​`qt5`​项目默认会自动将`dll`复制到对应的输出目录
 
 ![image](assets/image-20260119232716-enadcse.png)
+
+‍
